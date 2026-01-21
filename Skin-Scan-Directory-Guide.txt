@@ -1,0 +1,84 @@
+📁 SKIN-SCAN PROJECT – FILE DIRECTORY GUIDE
+
+👋 Welcome!
+This document explains the folder and file structure of the Skin-Scan React project.
+It helps new users, reviewers, and examiners understand the project easily.
+
+--------------------------------------------------
+
+📦 PROJECT ROOT (myapp)
+
+📂 public/
+🔹 Contains static files
+🔹 Includes index.html and public assets
+🔹 Files here are directly served by the browser
+
+📂 src/
+🔹 Main source code of the application
+🔹 Contains:
+   • components/ → Reusable React components
+   • pages/ → Application pages/views
+   • assets/ → Images, icons, styles
+   • App.tsx → Root React component
+   • main.tsx → Application entry point
+
+--------------------------------------------------
+
+📄 IMPORTANT FILES
+
+📄 package.json
+🔹 Project metadata
+🔹 Dependencies and scripts
+
+📄 package-lock.json
+🔹 Locks exact dependency versions
+
+📄 vite.config.ts
+🔹 Vite build and dev server configuration
+
+📄 tsconfig.json
+🔹 TypeScript configuration
+
+📄 eslint.config.js
+🔹 Code quality and linting rules
+
+📄 .gitignore
+🔹 Files and folders ignored by Git
+🔹 Example: node_modules, build files
+
+📄 README.md
+🔹 Main project documentation
+
+--------------------------------------------------
+
+🚫 FILES NOT UPLOADED TO GITHUB
+
+❌ node_modules/
+🔹 Auto-generated
+🔹 Created after running: npm install
+🔹 Not uploaded to keep repository lightweight
+
+❌ .env files
+🔹 May contain sensitive information
+
+--------------------------------------------------
+
+▶️ HOW TO RUN THE PROJECT
+
+1️⃣ Install dependencies:
+   npm install
+
+2️⃣ Start development server:
+   npm run dev
+
+--------------------------------------------------
+
+🎓 PROJECT INFO
+
+📌 Project Name: Skin-Scan
+📌 Type: React + TypeScript (Vite)
+📌 Purpose: Project Making
+
+👤 Author: Saad
+
+✅ This file is provided for clear understanding of the project structure.
